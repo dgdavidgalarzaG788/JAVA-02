@@ -1,0 +1,102 @@
+[
+  {
+    "codigo": "F001",
+    "jugador": "Julián Álvarez",
+    "posicion": "Delantero centro",
+    "club_origen": "Manchester City",
+    "club_destino": "Atlético de Madrid",
+    "valor_traspaso": 75000000.00,
+    "tipo_operacion": "Traspaso definitivo",
+    "anio_contrato": 2030
+  },
+  {
+    "codigo": "F002",
+    "jugador": "Moisés Caicedo",
+    "posicion": "Mediocentro defensivo",
+    "club_origen": "Brighton & Hove Albion",
+    "club_destino": "Chelsea FC",
+    "valor_traspaso": 116000000.00,
+    "tipo_operacion": "Traspaso definitivo",
+    "anio_contrato": 2031
+  },
+  {
+    "codigo": "F003",
+    "jugador": "Dani Olmo",
+    "posicion": "Mediapunta",
+    "club_origen": "RB Leipzig",
+    "club_destino": "FC Barcelona",
+    "valor_traspaso": 55000000.00,
+    "tipo_operacion": "Traspaso definitivo",
+    "anio_contrato": 2030
+  },
+  {
+    "codigo": "F004",
+    "jugador": "Kylian Mbappé",
+    "posicion": "Extremo izquierdo",
+    "club_origen": "Paris Saint-Germain",
+    "club_destino": "Real Madrid",
+    "valor_traspaso": 0.00,
+    "tipo_operacion": "Agente libre",
+    "anio_contrato": 2029
+  },
+  {
+    "codigo": "F005",
+    "jugador": "Piero Hincapié",
+    "posicion": "Defensa central",
+    "club_origen": "Bayer Leverkusen",
+    "club_destino": "Inter de Milán",
+    "valor_traspaso": 38500000.00,
+    "tipo_operacion": "Traspaso definitivo",
+    "anio_contrato": 2029
+  },
+  {
+    "codigo": "F006",
+    "jugador": "Leny Yoro",
+    "posicion": "Defensa central",
+    "club_origen": "LOSC Lille",
+    "club_destino": "Manchester United",
+    "valor_traspaso": 62000000.00,
+    "tipo_operacion": "Traspaso definitivo",
+    "anio_contrato": 2029
+  },
+  {
+    "codigo": "F007",
+    "jugador": "Riccardo Calafiori",
+    "posicion": "Defensa central / Lateral",
+    "club_origen": "Bologna FC",
+    "club_destino": "Arsenal FC",
+    "valor_traspaso": 45000000.00,
+    "tipo_operacion": "Traspaso definitivo",
+    "anio_contrato": 2029
+  },
+  {
+    "codigo": "F008",
+    "jugador": "Kendry Páez",
+    "posicion": "Mediocentro ofensivo",
+    "club_origen": "Independiente del Valle",
+    "club_destino": "Chelsea FC",
+    "valor_traspaso": 20000000.00,
+    "tipo_operacion": "Traspaso definitivo",
+    "anio_contrato": 2030
+  },
+  {
+    "codigo": "F009",
+    "jugador": "João Félix",
+    "posicion": "Mediapunta / Delantero",
+    "club_origen": "Atlético de Madrid",
+    "club_destino": "Chelsea FC",
+    "valor_traspaso": 52000000.00,
+    "tipo_operacion": "Traspaso definitivo",
+    "anio_contrato": 2030
+  },
+  {
+    "codigo": "F010",
+    "jugador": "Gonçalo Ramos",
+    "posicion": "Delantero centro",
+    "club_origen": "SL Benfica",
+    "club_destino": "Paris Saint-Germain",
+    "valor_traspaso": 65000000.00,
+    "tipo_operacion": "Traspaso definitivo",
+    "anio_contrato": 2028
+  }
+]
